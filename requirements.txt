@@ -1,0 +1,9 @@
+opencv-python
+PyMuPDF
+numpy
+pypdf
+reportlab
+python-dotenv
+openai
+pillow
+PyQt5
